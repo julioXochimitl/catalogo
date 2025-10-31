@@ -1,0 +1,82 @@
+.card-style{
+    margin-bottom: 4rem;
+}
+
+
+.nunito{
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.fredoka{
+    font-family: "Fredoka", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+}
+
+h1{
+    font-size: 2.5rem;
+    color: #20262E;
+}
+
+h5{
+    font-size: 1.5rem;
+    color: #20262E;
+}
+
+
+
+.title{
+    background-color: #B39DDB;
+    padding: 1rem;
+    border-radius: 1rem;
+    margin-bottom: .5rem;
+    
+}
+
+.info{
+    background-color: #F1F1F1;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+
+.info img{
+    height: 3rem;
+}
+
+
+.img-style{
+    background-color: none;
+    height: 100%;
+}
+
+.img-style img{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+
+.texto-vertical{
+    writing-mode: vertical-lr;
+    border-radius: 1rem;
+    padding: 1rem;
+    background-color: #B39DDB;
+}
+
+.texto-vertical h1{
+    font-size: 5rem;
+}
+
+.table-style {
+    background-color: red;
+}
+
+tr{
+    margin-bottom: 1rem;
+}

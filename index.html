@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>CATALOGO JUGUETIBICI 2025</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="style2.css">
+
+
+        <!--FONTS-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+
+    </head>
+
+    <body>
+
+        <!--
+        <div class="row estilo-titulo">
+            <h2>Catalogo Juguetibici Cuautitlan</h2>
+        </div>-->
+
+        <div class="row">
+
+            <!--CONTENIDO-->
+            <div class="col-11 text-center estilo-contenido">
+                <div class="row" id="contenedor">
+
+
+                    <div class="col-6 card-style">
+                        <div class="row">
+                            <div class="col-8 text-start d-flex flex-column align-self-center">
+                                <div class="title fredoka">
+                                    <h1>Mattel Fisher-Price Teléfono Parlanchín Rojo</h1>
+                                </div>
+                                <div class="info d-flex justify-content-between align-items-center nunito">
+                                    <h5><i>Cod. MAT11829 Mod. JGG97</i></h5>
+                                    <img src="https://juguetibici.com/cdn/shop/files/JB_Logo_500x275_951258c6-4af2-46ae-90c7-12c032eaa7c6_240x.png?v=1697988792" alt="">
+                                    <img src="https://1000marcas.net/wp-content/uploads/2020/11/Mattel-Logo.png" alt="">
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="img-style">
+                                    <img src="https://juguetibici.com/cdn/shop/files/MAT11829_001_1024x1024.jpg?v=1757101124" alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-6 card-style">
+                        <div class="row">
+                            <div class="col-8 text-start d-flex flex-column align-self-center">
+                                <div class="title fredoka">
+                                    <h1>Mattel Fisher-Price Teléfono Parlanchín Rojo</h1>
+                                </div>
+                                <div class="info d-flex justify-content-between align-items-center nunito">
+                                    <h5><i>Cod. MAT11829 Mod. JGG97</i></h5>
+                                    <img src="https://juguetibici.com/cdn/shop/files/JB_Logo_500x275_951258c6-4af2-46ae-90c7-12c032eaa7c6_240x.png?v=1697988792" alt="">
+                                    <img src="https://1000marcas.net/wp-content/uploads/2020/11/Mattel-Logo.png" alt="">
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="img-style">
+                                    <img src="https://juguetibici.com/cdn/shop/files/MAT11829_001_1024x1024.jpg?v=1757101124" alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <!--/CONTENIDO-->
+
+            <div class="col-1 texto-vertical fredoka d-flex align-items-center justify-content-between">
+                <h1>PREESCOLAR</h1>
+                <!--p>1</!--p-->
+            </div>
+        </div>
+        
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+
+
+        <script>
+
+fetch('datos.json')
+    .then((response) => response.json())
+    .then(datos => {
+
+        const contenedor = document.getElementById('contenedor');
+        let html = '';
+
+        let = multiplicador = 0;
+        let inicio = 8 * multiplicador;
+        let fin = inicio + 8
+
+        for (let i = 0; i < datos.length ; i++) {
+            const element = datos[i];
+
+            html +=
+                `   <div class="col-6 card-style">
+                        <div class="row">
+                            <div class="col-8 text-start d-flex flex-column align-self-center">
+                                <div class="title fredoka">
+                                    <h1>${element.DESCRIPCION}</h1>
+                                </div>
+                                <div class="info d-flex justify-content-between align-items-center nunito">
+                                    <h5><i>Cod. ${element.CODIGO} Mod. ${element.MODELO}</i></h5>
+                                    <img src="https://juguetibici.com/cdn/shop/files/JB_Logo_500x275_951258c6-4af2-46ae-90c7-12c032eaa7c6_240x.png?v=1697988792" alt="">
+                                    <img src="${element.MARCA}" alt="${element.MARCA}">
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="img-style">
+                                    <img src="${element.IMAGEN}" alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>`;
+        }
+
+        contenedor.innerHTML = html;
+
+    });
+
+
+        </script>
+
+
+
+
+    </body>
+
+</html>

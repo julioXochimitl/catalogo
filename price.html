@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>LISTA DE PRECIOS JUGUETIBICI 2025</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="style2.css">
+
+
+        <!--FONTS-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+
+    </head>
+
+    <body>
+
+        <!--
+        <div class="row estilo-titulo">
+            <h2>Catalogo Juguetibici Cuautitlan</h2>
+        </div>-->
+
+        <div class="row">
+
+            <!--CONTENIDO-->
+            <div class="col-11 text-center estilo-contenido">
+                
+                <table class="table">
+                    <thead class="fredoka" style="font-size: 1.5rem;">
+                        <tr>
+                            <th>PAG</th>
+                            <th>CÓDIGO</th>
+                            <th>MODELO</th>
+                            <th>DESCRIPCIÓN</th>
+                            <th>PRECIO</th>
+                        </tr>
+                    </thead>
+                    <tbody class="nunito" id="contenedor" style="font-size: 1.2rem;">
+                        <tr>
+                            <th style="background-color: #B39DDB;">HOLA</th>
+                            <th style="background-color: #B39DDB;">HOLA</th>
+                            <th style="background-color: #B39DDB;">HOLA</th>
+                            <th style="background-color: #B39DDB;">HOLA</th>
+                            <th style="background-color: #B39DDB;">HOLA</th>
+                        </tr>
+                        <tr>
+                            <th style="background-color: #F1F1F1;">HOLA</th>
+                            <th style="background-color: #F1F1F1;">HOLA</th>
+                            <th style="background-color: #F1F1F1;">HOLA</th>
+                            <th style="background-color: #F1F1F1;">HOLA</th>
+                            <th style="background-color: #F1F1F1;">HOLA</th>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+            <!--/CONTENIDO-->
+
+            <div class="col-1 texto-vertical fredoka d-flex align-items-center justify-content-between">
+                <h1>PRESCOLAR</h1>
+                <!--p>1</!--p-->
+            </div>
+        </div>
+        
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+
+
+        <script>
+
+fetch('datos.json')
+    .then((response) => response.json())
+    .then(datos => {
+
+        const contenedor = document.getElementById('contenedor');
+        let html = '';
+
+        let firstColor = "B39DDB";
+        let secondColor = "F1F1F1";
+
+        let = multiplicador = 2;
+        let inicio = 8 * multiplicador;
+        let fin = inicio + 8
+
+        let fila=0;
+
+        for (let i = 0; i < datos.length; i++) {
+            const element = datos[i];
+
+            const color = (fila % 2 === 0) ? firstColor : secondColor;
+            fila = fila + 1;
+
+            html +=
+                `   <tr> 
+                            <th style="background-color: #${color};"><b>HOLA</b></th>
+                            <th style="background-color: #${color};">${element.CODIGO}</th>
+                            <th style="background-color: #${color};">${element.MODELO}</th>
+                            <th class="text-start" style="background-color: #${color};">${element.DESCRIPCION}</th>
+                            <th style="background-color: #${color};"><b>$${element.PRECIO}</b></th>
+                        </tr>`;
+        }
+
+        contenedor.innerHTML = html;
+
+    });
+
+
+        </script>
+
+
+
+
+    </body>
+
+</html>

@@ -1,0 +1,35 @@
+body{
+    padding: 3rem;
+}
+
+.estilo-titulo{
+    background-color: burlywood;
+    margin-bottom: 1rem;
+    padding: 1rem;
+}
+
+.estilo-titulo h2{
+    font-size: 6rem;
+}
+
+.estilo-contenido{
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    
+}
+
+
+.estilo-carta img{
+    width: 20rem;
+}
+
+
+
+
+.contenedor-img{
+    width: 10rem;
+}
+
+p{
+    text-align: justify;
+}
